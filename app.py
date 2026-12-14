@@ -128,7 +128,7 @@ if exclude_incomplete:
 f = df[mask]
 
 # ------------------------------------------------------------------ header and KPIs
-st.title("📊 Customer, Product & Profitability Dashboard")
+st.title(" Customer, Product & Profitability Dashboard")
 st.caption("APL Logistics | Which customers, products and markets create profit, and which destroy it?")
 
 if f.empty:
