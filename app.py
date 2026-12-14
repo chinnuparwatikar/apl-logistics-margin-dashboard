@@ -10,7 +10,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 
-st.set_page_config(page_title="APL Logistics | Profitability", page_icon="📊", layout="wide")
+st.set_page_config(page_title="APL Logistics | Profitability", layout="wide")
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "dashboard_data.csv.gz"
