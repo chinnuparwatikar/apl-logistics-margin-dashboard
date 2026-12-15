@@ -14,10 +14,7 @@ st.set_page_config(page_title="APL Logistics | Profitability", layout="wide")
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "dashboard_data.csv.gz"
-POWERBI_IMAGES = ROOT / "assets" / "powerbi"
 
-# After you publish your Power BI report, paste its public link here (inside the quotes).
-POWERBI_EMBED_URL = ""
 
 BAND_ORDER = ["0%", "1-5%", "6-10%", "11-15%", "16-20%", "21-25%"]
 GREEN, RED, BLUE, ORANGE = "#2e9e6b", "#e5534b", "#2f6fdb", "#f08c3a"
