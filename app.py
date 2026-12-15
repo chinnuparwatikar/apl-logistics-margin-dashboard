@@ -258,21 +258,4 @@ with tab_disc:
     st.caption("Assumptions: customers buy the same quantity at the lower discount and costs do not change. "
                "Real demand would likely fall, so treat this as a ceiling, not a forecast.")
 
-# ------------------------------------------------------------------ tab 5: Power BI
-with tab_bi:
-    st.subheader("Power BI report")
-    if POWERBI_EMBED_URL:
-        st.link_button("Open the report in a new tab", POWERBI_EMBED_URL)
-        components.html(
-            f'<iframe title="Power BI report" width="100%" height="680" src="{POWERBI_EMBED_URL}" '
-            'frameborder="0" allowFullScreen="true"></iframe>',
-            height=700,
-        )
-    else:
-        st.write("Screenshots of the Power BI report built from the same cleaned data.")
-        images = sorted(POWERBI_IMAGES.glob("*.png")) if POWERBI_IMAGES.exists() else []
-        if images:
-            for img in images:
-                st.image(str(img), caption=img.stem.replace("_", " "))
-        else:
-            st.info("Add PNG screenshots to assets/powerbi/ (or set POWERBI_EMBED_URL at the top of app.py).")
+
