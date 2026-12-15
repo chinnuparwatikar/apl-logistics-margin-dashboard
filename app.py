@@ -143,8 +143,8 @@ k3.metric("Profit", f"${profit:,.0f}")
 k4.metric("Margin %", f"{profit / net_rev * 100:.1f}%")
 k5.metric("Losing lines", f"{f['is_loss'].mean() * 100:.1f}%")
 
-tab_over, tab_cust, tab_prod, tab_disc, tab_bi = st.tabs(
-    ["Revenue & Profit", "Customer Value", "Product & Category", "Discount Impact", "Power BI"]
+tab_over, tab_cust, tab_prod, tab_disc = st.tabs(
+    ["Revenue & Profit", "Customer Value", "Product & Category", "Discount Impact"]
 )
 
 # ------------------------------------------------------------------ tab 1: overview
