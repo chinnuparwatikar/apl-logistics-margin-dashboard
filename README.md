@@ -75,13 +75,7 @@ Losing lines   Share of order lines flagged as a loss
 Customers      Grouped by customer id, because names are not unique
 
 
-6. TABLEAU (OPTIONAL)
----------------------
-After publishing to Tableau Public, paste the link into TABLEAU_URL near
-the top of app.py. The embedded view needs an internet connection.
-
-
-7. LIMITATIONS
+6. LIMITATIONS
 --------------
 - No order date, so there are no trends over time.
 - No Order Id, so results cannot be grouped by order.
@@ -93,7 +87,7 @@ the top of app.py. The embedded view needs an internet connection.
   exclude box.
 
 
-8. DATA PRIVACY
+7. DATA PRIVACY
 ---------------
 The dataset contains customer names and addresses, and the Customer
 Value tab displays names. Do not publish the raw data or a public copy of
